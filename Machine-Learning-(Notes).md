@@ -10,12 +10,13 @@ It can help us group observations that are “similar” based on predefined cri
 ### Step 1: 
 Determine the distance metrics 
 (Single/ complete/ distance between centroids/ average linkage) 
-
+```
+haha
+```
 ### Step 2: 
-Determine the formula for distance measurement
-("euclidean", "maximum", "manhattan", "canberra", "binary" or "minkowski".)
-Tips: We should normalize the data before implementing clustering. Otherwise, some large valued units will dominate the computed dissimilarity. 
-[Reason]( http://stats.stackexchange.com/questions/30317/reason-to-normalize-in-euclidean-distance-measures-in-hierarchical-clustering)
+Determine the formula for distance measurement("euclidean", "maximum", "manhattan", "canberra", "binary" or "minkowski".)
+
+Tips: We should normalize the data before implementing clustering. Otherwise, some large valued units will dominate the computed dissimilarity. [Reason]( http://stats.stackexchange.com/questions/30317/reason-to-normalize-in-euclidean-distance-measures-in-hierarchical-clustering)
 
 ### Step3: 
 Implement the hierarchical clustering in R 
