@@ -1,8 +1,8 @@
 # Clustering 
-What is clustering? 
+## What is clustering? 
 Clustering is an unsupervised method, it does not need the label information or don't have ‘y’. It can be applied to identify the potential pattern in the data or separate the data into several groups. 
 
-What can this algorithm do?
+## What can this algorithm do?
 It can help us group observations that are “similar” based on predefined criteria (e.g. similarity). 
 (Tip: if you want to cluster the data w.r.t the columns in R, you should transpose the dataset first) 
 
@@ -66,7 +66,7 @@ rect.hclust(hierClu, k=5, border="red")
 
 ### Repeat Step 3 and Step 4 until each object in the most similar centres 
 
-How to choose the optimal number of clusters? 
+## How to choose the optimal number of clusters? 
 1. Plot a "Cost vs number of clusters" figure, and choose the elbow as the best number of clusters (below). 
 ![Elbow Method](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/ElbowMe.jpeg)
 
@@ -97,7 +97,7 @@ where m is any real number greater than 1, uij is the degree of membership of xi
 Fuzzy partitioning is carried out through an iterative optimization of the objective function shown above, with the update of membership uij and the cluster centers cj by:
 ![Explanation](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansExplain.jpeg)
 
-This iteration will stop when ， ![Objective function](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansTerm.png), and theta is a termination value between 0 and 1, k is the iteration step. 
+This iteration will stop when ， ![Termination condition](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansTerm.png), and theta is a termination value between 0 and 1, k is the iteration step. 
 
 The complete procedures are shown below: 
 ![Complete procedure](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansComp.png)
@@ -113,7 +113,8 @@ cClu <- cmeans(dataMatrix, centers = 6, m = 2)
 cPlot <- plot(dataMatrix, col = (cClu$cluster +1), main = "visualization of cmeans clustering")
 
 ```
-Difference between K-means and C-means ? 
+
+## Difference between K-means and C-means ? 
 In the FCM (Fuzzy c-means) approach, each object does not belong to certain cluster. Instead, it gives probabilities for objects in each cluster. [Detail](https://home.deib.polimi.it/matteucc/Clustering/tutorial_html/cmeans.html)
 
 Besides, when you reduce the value of m, the result will become more accurate. 
