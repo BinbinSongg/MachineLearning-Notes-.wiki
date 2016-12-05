@@ -54,7 +54,7 @@ rect.hclust(hierClu, k=5, border="red")
 
 # Partitioning methods (k-means, fuzzy c-means)
 ## k-means 
-![My Unicorn](https://github.com/BinbinSongg/MachineLearning-Notes-/Figure/kmeansComp.jpeg) 
+![My Unicorn](MachineLearning-Notes-/Figure/kmeansComp.jpeg) 
 
 ### Step 1: Randomly choose k points as the initial centres 
 
