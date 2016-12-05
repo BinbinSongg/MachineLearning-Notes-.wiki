@@ -67,8 +67,9 @@ rect.hclust(hierClu, k=5, border="red")
 ### Repeat Step 3 and Step 4 until each object in the most similar centres 
 
 How to choose the optimal number of clusters? 
-1. Plot a "Cost vs number of clusters" figure, and choose the elbow as the best number of clusters. 
-[figure]
+1. Plot a "Cost vs number of clusters" figure, and choose the elbow as the best number of clusters (below). 
+![Elbow Method](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/ElbowMe.jpeg)
+
 2. Consider the relationship between number of clusters and actual problem. For example, I want to do the clustering 
 
 Tips: 
@@ -90,16 +91,16 @@ kPlot <- plot(dataMatrix, col = (kClu$cluster +1), main = "visualization of kmea
 ## Fuzzy C-means clustering
 Fuzzy c-means can allow one piece of data to belong to two or more clusters, and for each assignment giving a probability. 
 And, we are trying to minimise following function:
-![Objective function](https://github.com/BinbinSongg/MachineLearning-Notes-/tree/master/Figure/cmeansObjective.jpeg)
+![Objective function](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansObjective.jpeg)
 
 where m is any real number greater than 1, uij is the degree of membership of xi in the cluster j, xi is the ith of d-dimensional measured data, cj is the d-dimension center of the cluster, and ||*|| is any norm expressing the similarity between any measured data and the center.
 Fuzzy partitioning is carried out through an iterative optimization of the objective function shown above, with the update of membership uij and the cluster centers cj by:
-![Explanation](hhttps://github.com/BinbinSongg/MachineLearning-Notes-/tree/master/Figure/cmeansExplain.jpeg)
+![Explanation](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansExplain.jpeg)
 
-This iteration will stop when ， ![Objective function](https://github.com/cmeansTerm.png), and theta is a termination value between 0 and 1, k is the iteration step. 
+This iteration will stop when ， ![Objective function](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansTerm.png), and theta is a termination value between 0 and 1, k is the iteration step. 
 
 The complete procedures are shown below: 
-![Complete procedure](https://github.com/BinbinSongg/MachineLearning-Notes-/tree/master/Figure/cmeansComp.png)
+![Complete procedure](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansComp.png)
 
 ### Example 
 ```
@@ -114,4 +115,6 @@ cPlot <- plot(dataMatrix, col = (cClu$cluster +1), main = "visualization of cmea
 ```
 Difference between K-means and C-means ? 
 In the FCM (Fuzzy c-means) approach, each object does not belong to certain cluster. Instead, it gives probabilities for objects in each cluster. [Detail](https://home.deib.polimi.it/matteucc/Clustering/tutorial_html/cmeans.html)
+
+Besides, when you reduce the value of m, the result will become more accurate. 
 
