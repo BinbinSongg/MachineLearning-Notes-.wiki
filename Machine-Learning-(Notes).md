@@ -39,7 +39,6 @@ data("leukemiasEset")
 dataMatrix <- exprs(leukemiasEset)
 # obtain and summarize phenodata
 phenodata <- pData(leukemiasEset)
-
 #-----------hierachical clustering--------------
 par(mfrow = c(1,1))
 # standardize the data before implemeting the clustering 
@@ -55,7 +54,7 @@ rect.hclust(hierClu, k=5, border="red")
 
 # Partitioning methods (k-means, fuzzy c-means)
 ## k-means 
-![My Unicorn](https://github.com/BinbinSongg/MachineLearning-Notes-/tree/master/Figure/kmeansComp.jpeg) 
+![My Unicorn](https://github.com/BinbinSongg/MachineLearning-Notes-/Figure/kmeansComp.jpeg) 
 
 ### Step 1: Randomly choose k points as the initial centres 
 
