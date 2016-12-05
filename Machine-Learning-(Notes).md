@@ -56,15 +56,20 @@ rect.hclust(hierClu, k=5, border="red")
 ## k-means 
 ![My Unicorn](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/kmeansComp.jpeg) 
 
-### Step 1: Randomly choose k points as the initial centres 
+### Step 1
+Randomly choose k points as the initial centres 
 
-### Step 2: Assign each object to most similar centres 
+### Step 2 
+Assign each object to most similar centres 
 
-### Step 3: For each new cluster, update the cluster means 
+### Step 3
+For each new cluster, update the cluster means 
 
-### Step 4: Reassign each object to new cluster 
+### Step 4 
+Reassign each object to new cluster 
 
-### Repeat Step 3 and Step 4 until each object in the most similar centres 
+### Iteration
+Repeat Step 3 and Step 4 until each object in the most similar centres 
 
 ## How to choose the optimal number of clusters? 
 1. Plot a "Cost vs number of clusters" figure, and choose the elbow as the best number of clusters (below). 
@@ -97,10 +102,10 @@ where m is any real number greater than 1, uij is the degree of membership of xi
 Fuzzy partitioning is carried out through an iterative optimization of the objective function shown above, with the update of membership uij and the cluster centers cj by:
 ![Explanation](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansExplain.jpeg)
 
-This iteration will stop when ， ![Termination condition](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansTerm.png), and theta is a termination value between 0 and 1, k is the iteration step. 
+This iteration will stop when ， ![Termination condition](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansTerm.jpeg), and theta is a termination value between 0 and 1, k is the iteration step. 
 
 The complete procedures are shown below: 
-![Complete procedure](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansComp.png)
+![Complete procedure](https://github.com/BinbinSongg/MachineLearning-Notes-/blob/master/Figure/cmeansComp.jpeg)
 
 ### Example 
 ```
